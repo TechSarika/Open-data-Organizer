@@ -1,0 +1,10 @@
+# Optional Python dependencies for the Open Data Organizer data pipeline.
+# Note: The web frontend itself is built with React/TypeScript/Vite and manages
+# its dependencies in package.json (install with `npm install`).
+
+pandas>=2.2.0
+beautifulsoup4>=4.12.3
+requests>=2.32.0
+plotly>=5.22.0
+streamlit>=1.36.0
+openpyxl>=3.1.5
